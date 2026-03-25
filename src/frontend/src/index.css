@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* BlindAssist Store Design Tokens */
+    /* Deep navy #1F2F3B → oklch(0.27 0.04 228) */
+    /* Light cool gray #EEF3F6 → oklch(0.95 0.01 220) */
+    /* White #FFFFFF → oklch(1 0 0) */
+    /* Mustard/gold #C7921A → oklch(0.65 0.13 72) */
+    /* Main text #111111 → oklch(0.13 0 0) */
+    /* Secondary text #666666 → oklch(0.47 0 0) */
+
+    --background: 0.97 0.005 220;
+    --foreground: 0.13 0 0;
+    --card: 1 0 0;
+    --card-foreground: 0.13 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.13 0 0;
+    --primary: 0.27 0.04 228;
+    --primary-foreground: 0.97 0 0;
+    --secondary: 0.95 0.01 220;
+    --secondary-foreground: 0.27 0.04 228;
+    --muted: 0.93 0.01 220;
+    --muted-foreground: 0.47 0 0;
+    --accent: 0.65 0.13 72;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.89 0.015 220;
+    --input: 0.89 0.015 220;
+    --ring: 0.65 0.13 72;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.27 0.04 228;
+    --sidebar-foreground: 0.97 0 0;
+    --sidebar-primary: 0.65 0.13 72;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.32 0.04 228;
+    --sidebar-accent-foreground: 0.97 0 0;
+    --sidebar-border: 0.35 0.04 228;
+    --sidebar-ring: 0.65 0.13 72;
+
+    /* Custom named tokens */
+    --navy: 0.27 0.04 228;
+    --gold: 0.65 0.13 72;
+    --cool-gray: 0.95 0.01 220;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+    font-weight: 700;
+  }
+}
